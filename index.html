@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lanchonete</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="conteiner">
+
+        <div class="conteiner-titulo">
+            <h1>Lanchonete 2° DEV</h1>
+        </div>
+
+        <form onsubmit="return false;">
+            <p class="form-paragrafo">Escolha o produto</p>
+
+            <label class="form-rotulo">
+                <input type="radio" name="produto" value="100"> Cachorro Quente
+            </label>
+            <label class="form-rotulo">
+                <input type="radio" name="produto" value="101"> Bauru Simples
+            </label>
+            <label class="form-rotulo">
+                <input type="radio" name="produto" value="102"> Bauru com Ovo
+            </label>
+            <label class="form-rotulo">
+                <input type="radio" name="produto" value="103"> Hambúrguer
+            </label>
+            <label class="form-rotulo">
+                <input type="radio" name="produto" value="104"> X-Burguer
+            </label>
+            <label class="form-rotulo">
+                <input type="radio" name="produto" value="105"> Refrigerante
+            </label>
+
+            <input type="number" id="quantidade" placeholder="Quantidade">
+
+            <button class="form-botao" onclick="adicionarProduto()">Adicionar</button>
+            <button class="form-botao finalizar" onclick="finalizarCompra()">Finalizar Compra</button>
+        </form>
+
+        <div class="carrinho">
+            <h2>Carrinho</h2>
+            <p id="lista"></p>
+            <p id="total"></p>
+        </div>
+
+    </main>
+</body>
+</html>

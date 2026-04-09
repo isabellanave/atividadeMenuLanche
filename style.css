@@ -1,0 +1,47 @@
+body {
+    background: linear-gradient(135deg, rgb(0, 0, 0), rgb(255, 98, 0));
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.conteiner {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+}
+
+.form-rotulo {
+    display: block;
+    margin: 5px 0;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+}
+
+.form-botao {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background: rgb(255, 119, 0);
+    color: white;
+    cursor: pointer;
+}
+
+.finalizar {
+    background-color: rgb(0, 0, 0);
+}
+
+.carrinho {
+    margin-top: 20px;
+    padding: 10px;
+    border: 2px solid black;
+    background: #f5f5f5;
+}
